@@ -42,3 +42,7 @@ This page is not an endorsement of any of the following
 # Known Consumers of SARIF
 - [Fortify SSC Parser](https://github.com/fortify-ps/fortify-ssc-parser-sarif) is a plugin allowing import of SARIF files into [Fortify Application Security](https://www.microfocus.com/en-us/solutions/application-security)
 - [GitHub Advanced Security code scanning](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning)
+- [React component](https://www.sarif.info/#viewersSection)
+- [Visual Studio extension](https://www.sarif.info/#viewersSection)
+- [VS Code extension](https://www.sarif.info/#viewersSection)
+
