@@ -18,7 +18,6 @@ This page is not an endorsement of any of the following
 - [Electronegativity](https://github.com/doyensec/electronegativity) is a tool to identify misconfigurations and security anti-patterns in Electron-based applications.
 - [Flawfinder](https://github.com/david-a-wheeler/flawfinder) is a C/C++ source code security checker.
 - [FortifyVulnerabilityExporter](https://github.com/fortify/FortifyVulnerabilityExporter#github-configuration) allows exporting vulnerabilities from Fortify on Demand and Fortify Software Security Center to third-party products and output formats.
-- [Fortify Ssc Parser](https://github.com/fortify-ps/fortify-ssc-parser-sarif) is a plugin allows for importing SARIF (Static Analysis Results Interchange Format) files.
 - [GCC](https://gcc.gnu.org/), the GNU Compiler Collection can emit its diagnostics in SARIF format [from GCC 13 onwards](https://gcc.gnu.org/pipermail/gcc-patches/2022-June/596138.html)
 - [GitHub CodeQL](https://docs.github.com/en/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning-with-codeql)
 - [GoSec](https://github.com/securego/gosec) is a GoLang security checker.
@@ -41,5 +40,5 @@ This page is not an endorsement of any of the following
 - [Upgrade Assistant](https://github.com/dotnet/upgrade-assistant) is a project that enables automation of common tasks related to upgrading .NET Framework projects to the latest versions of .NET.
 
 # Known Consumers of SARIF
-
+- [Fortify Ssc Parser](https://github.com/fortify-ps/fortify-ssc-parser-sarif) is a plugin allows for importing SARIF (Static Analysis Results Interchange Format) files.
 - [GitHub Advanced Security code scanning](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning)
