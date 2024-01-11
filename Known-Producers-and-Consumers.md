@@ -40,5 +40,5 @@ This page is not an endorsement of any of the following
 - [Upgrade Assistant](https://github.com/dotnet/upgrade-assistant) is a project that enables automation of common tasks related to upgrading .NET Framework projects to the latest versions of .NET.
 
 # Known Consumers of SARIF
-- [Fortify Ssc Parser](https://github.com/fortify-ps/fortify-ssc-parser-sarif) is a plugin allows for importing SARIF (Static Analysis Results Interchange Format) files.
+- [Fortify SSC Parser](https://github.com/fortify-ps/fortify-ssc-parser-sarif) is a plugin allowing import of SARIF files into [Fortify Application Security](https://www.microfocus.com/en-us/solutions/application-security)
 - [GitHub Advanced Security code scanning](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning)
