@@ -16,7 +16,6 @@ This page is not an endorsement of any of the following
 - [Detekt](https://github.com/detekt/detekt) is a static code analysis tool for the Kotlin programming language.
 - [DevSkim](https://github.com/microsoft/devskim) is a set of IDE checkers and language analyzers that provide inline security analysis.
 - [Electronegativity](https://github.com/doyensec/electronegativity) is a tool to identify misconfigurations and security anti-patterns in Electron-based applications.
-- [ESLint Sarif Formatter](https://www.npmjs.com/package/eslint.formatter.sarif) enables SARIF export for [ESLint](https://eslint.org/), a JavaScript static analyzer.
 - [Flawfinder](https://github.com/david-a-wheeler/flawfinder) is a C/C++ source code security checker.
 - [FortifyVulnerabilityExporter](https://github.com/fortify/FortifyVulnerabilityExporter#github-configuration) allows exporting vulnerabilities from Fortify on Demand and Fortify Software Security Center to third-party products and output formats.
 - [Fortify Ssc Parser](https://github.com/fortify-ps/fortify-ssc-parser-sarif) is a plugin allows for importing SARIF (Static Analysis Results Interchange Format) files.
