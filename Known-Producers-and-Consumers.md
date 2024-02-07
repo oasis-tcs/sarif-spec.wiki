@@ -45,4 +45,5 @@ This page is not an endorsement of any of the following
 - [React component](https://www.sarif.info/#viewersSection)
 - [Visual Studio extension](https://www.sarif.info/#viewersSection)
 - [VS Code extension](https://www.sarif.info/#viewersSection)
+- [Warnings plugin for Jenkins](https://plugins.jenkins.io/warnings-ng/)
 
