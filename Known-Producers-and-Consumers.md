@@ -22,6 +22,7 @@ This page is not an endorsement of any of the following
 - [GitHub CodeQL](https://docs.github.com/en/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning-with-codeql)
 - [GoSec](https://github.com/securego/gosec) is a GoLang security checker.
 - [Kubesec](https://github.com/controlplaneio/kubesec), backed by ControlPlane.io provides Security risk analysis for Kubernetes resources.
+- [Mayhem](https://app.mayhem.security) is an application security platform for identifying defects in software.
 - [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) is is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework capable of performing static and dynamic analysis.
 - [NodeJSScan](https://github.com/ajinabraham/nodejsscan) is a Static security code scanner (SAST) for Node.js applications.
 - [Psalm](https://github.com/vimeo/psalm) is an open source tool for finding security vulnerabilities in PHP.
