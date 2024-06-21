@@ -18,7 +18,7 @@ This page is not an endorsement of any of the following
 - [Electronegativity](https://github.com/doyensec/electronegativity) is a tool to identify misconfigurations and security anti-patterns in Electron-based applications.
 - [Flawfinder](https://github.com/david-a-wheeler/flawfinder) is a C/C++ source code security checker.
 - [FortifyVulnerabilityExporter](https://github.com/fortify/FortifyVulnerabilityExporter#github-configuration) allows exporting vulnerabilities from Fortify on Demand and Fortify Software Security Center to third-party products and output formats.
-- [GCC](https://gcc.gnu.org/), the GNU Compiler Collection can emit its diagnostics in SARIF format [from GCC 13 onwards](https://gcc.gnu.org/pipermail/gcc-patches/2022-June/596138.html)
+- [GCC](https://gcc.gnu.org/), the GNU Compiler Collection can emit its diagnostics in SARIF format [from GCC 13 onwards](https://gcc.gnu.org/wiki/SARIF#GCC_as_a_SARIF_producer)
 - [GitHub CodeQL](https://docs.github.com/en/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning-with-codeql)
 - [GoSec](https://github.com/securego/gosec) is a GoLang security checker.
 - [Kubesec](https://github.com/controlplaneio/kubesec), backed by ControlPlane.io provides Security risk analysis for Kubernetes resources.
