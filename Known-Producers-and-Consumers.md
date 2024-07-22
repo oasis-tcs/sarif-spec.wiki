@@ -12,6 +12,7 @@ This page is not an endorsement of any of the following
 - [CodeQL](https://github.com/github/codeql) is a multilanguage, intraprocedural checker with a large rule set.
 - [CodeSonar](https://codesecure.com/our-products/codesonar/) is a static analysis tool which identifies programming bugs that can result in system crashes, memory corruption, leaks, data races, and security vulnerabilities.
 - [CredScan](https://secdevtools.azurewebsites.net/helpcredscan.html) is a file scanner that detects plaintext secrets.
+- [csdiff](https://github.com/csutils/csdiff) contains utilities for processing results of static analyzers, dynamic analyzers, and formal verification tools.
 - [DartAnalyzer](https://github.com/dart-lang/sdk/tree/master/pkg/analyzer_cli#dartanalyzer) is a dart/flutter analyzer.
 - [Detekt](https://github.com/detekt/detekt) is a static code analysis tool for the Kotlin programming language.
 - [DevSkim](https://github.com/microsoft/devskim) is a set of IDE checkers and language analyzers that provide inline security analysis.
@@ -41,6 +42,7 @@ This page is not an endorsement of any of the following
 - [Upgrade Assistant](https://github.com/dotnet/upgrade-assistant) is a project that enables automation of common tasks related to upgrading .NET Framework projects to the latest versions of .NET.
 
 # Known Consumers of SARIF
+- [csdiff](https://github.com/csutils/csdiff) contains utilities for processing results of static analyzers, dynamic analyzers, and formal verification tools.
 - [Fortify SSC Parser](https://github.com/fortify-ps/fortify-ssc-parser-sarif) is a plugin allowing import of SARIF files into [Fortify Application Security](https://www.microfocus.com/en-us/solutions/application-security)
 - [GitHub Advanced Security code scanning](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning)
 - [React component](https://www.sarif.info/#viewersSection)
