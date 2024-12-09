@@ -19,7 +19,7 @@ This page is not an endorsement of any of the following
 - [Electronegativity](https://github.com/doyensec/electronegativity) is a tool to identify misconfigurations and security anti-patterns in Electron-based applications.
 - [Flawfinder](https://github.com/david-a-wheeler/flawfinder) is a C/C++ source code security checker.
 - [FortifyVulnerabilityExporter](https://github.com/fortify/FortifyVulnerabilityExporter#github-configuration) allows exporting vulnerabilities from Fortify on Demand and Fortify Software Security Center to third-party products and output formats.
-- [GCC](https://gcc.gnu.org/), the GNU Compiler Collection can emit its diagnostics in SARIF format [from GCC 13 onwards](https://gcc.gnu.org/wiki/SARIF#GCC_as_a_SARIF_producer)
+- [GCC](https://gcc.gnu.org/), the GNU Compiler Collection, can emit its diagnostics in SARIF format [from GCC 13 onwards](https://gcc.gnu.org/wiki/SARIF#GCC_as_a_SARIF_producer), and from GCC 15 onwards has a shared library ([libgdiagnostics](https://gcc.gnu.org/wiki/libgdiagnostics)) which can emit SARIF.
 - [GitHub CodeQL](https://docs.github.com/en/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning-with-codeql)
 - [GoSec](https://github.com/securego/gosec) is a GoLang security checker.
 - [Kubesec](https://github.com/controlplaneio/kubesec), backed by ControlPlane.io provides Security risk analysis for Kubernetes resources.
@@ -44,6 +44,7 @@ This page is not an endorsement of any of the following
 # Known Consumers of SARIF
 - [csdiff](https://github.com/csutils/csdiff) contains utilities for processing results of static analyzers, dynamic analyzers, and formal verification tools.
 - [Fortify SSC Parser](https://github.com/fortify-ps/fortify-ssc-parser-sarif) is a plugin allowing import of SARIF files into [Fortify Application Security](https://www.microfocus.com/en-us/solutions/application-security)
+- GCC 15 onwards ships with a utility called [sarif-replay](https://gcc.gnu.org/wiki/libgdiagnostics) which can replay results in .sarif files to stderr as if they were GCC diagnostics
 - [GitHub Advanced Security code scanning](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning)
 - [React component](https://www.sarif.info/#viewersSection)
 - [Visual Studio extension](https://www.sarif.info/#viewersSection)
