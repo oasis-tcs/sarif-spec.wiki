@@ -40,6 +40,8 @@ This page is not an endorsement of any of the following
 - [TFSec](https://github.com/tfsec/tfsec) uses static analysis of your terraform templates to spot potential security issues.
 - [Trivy](https://github.com/aquasecurity/trivy) is a vulnerability scanner for containers and other artifacts.
 - [Upgrade Assistant](https://github.com/dotnet/upgrade-assistant) is a project that enables automation of common tasks related to upgrading .NET Framework projects to the latest versions of .NET.
+- [verilator](https://www.veripool.org/verilator/) (Linter for SuperVerilog as specified in IEEE 1800-2017) offers SARIF as
+  report format
 
 # Known Consumers of SARIF
 - [csdiff](https://github.com/csutils/csdiff) contains utilities for processing results of static analyzers, dynamic analyzers, and formal verification tools.
