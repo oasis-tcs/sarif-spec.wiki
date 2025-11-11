@@ -1,3 +1,14 @@
+# 3.1 File Format
+## General
+
+### Other serialization formats
+
+The SARIF 2.1.0 spec says that although a "SARIF log file SHALL contain
+a serialization of the SARIF object model into the JSON format ... in the
+future, other serializations might be defined." (§3.1)
+
+* GCC 16: [added a "serialization" param to -fdiagnostics-add-output='s "sarif" scheme](https://gcc.gnu.org/pipermail/gcc-patches/2025-April/682354.html), but currently this must be "json" (I experimented with "cbor" and "json5", but didn't see worthwhile benefits).
+
 # 3.20 invocation object
 
 ## 3.8.1 `properties`
