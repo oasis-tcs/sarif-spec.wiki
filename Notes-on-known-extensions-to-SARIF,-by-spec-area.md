@@ -19,7 +19,7 @@ GCC 14 onwards can [capture timing/profile information about the compile/analysi
 # 3.38 threadFlowLocation object
 ## 3.38.8 kinds property
 
-* https://github.com/oasis-tcs/sarif-spec/issues/735 documents some `kinds` values used by GCC for exception-handling (and for other non-standard control flow).
+* https://github.com/oasis-tcs/sarif-spec/issues/735#issuecomment-3483545760 documents some `kinds` values used by GCC for exception-handling (and for other non-standard control flow).
 
 # 3.58 notification object
 
