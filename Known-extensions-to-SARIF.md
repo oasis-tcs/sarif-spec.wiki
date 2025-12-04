@@ -1,3 +1,5 @@
+> This page documents known extensions to SARIF structured by specification area (sections)
+
 # 3.1 File Format
 ## General
 
