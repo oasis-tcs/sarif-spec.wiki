@@ -29,6 +29,6 @@ This is an unofficial list of changes from SARIF 2.1 to 2.2; it covers changes s
 
 # Other changes
 * The SARIF specification is now maintained as a collection of Markdown files, rather than a Word document (#599) (#633)
-* Fixed the JSON Example for logicalLocation/kind (#673)
-* Fixed the Comprehensible Example #719 (#742)
+* Fixed the JSON Example for logicalLocation/kind (#670) (#673)
+* Fixed the Comprehensible Example (#719) (#742)
 * Fix typo in XML example of logical locations (#669) (#675)
