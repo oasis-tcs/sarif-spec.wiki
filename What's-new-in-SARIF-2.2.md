@@ -19,7 +19,9 @@ This is an unofficial list of changes from SARIF 2.1 to 2.2; it covers changes s
 * 3.58 `notification` object: added `"relatedLocations"` property (#491) (#643)
 
 * Appendix J: **Sample `sourceLanguage" Values**: new values added for source languages:
+  * `"algol68"` (#751) (#754)
   * `"assembler"` (#608) (#748)
+  * `"sarif"` (#654) (#690)
   * `"systemverilog"` (#687) (#688)
   * `"zig"` (#746) (#749)
 
