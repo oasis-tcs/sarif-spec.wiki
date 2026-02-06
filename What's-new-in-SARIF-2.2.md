@@ -11,10 +11,15 @@ This is an unofficial list of changes from SARIF 2.1 to 2.2; it covers changes s
 * 3.23 `artefact` object: added `"scannedFile"` as a value for the `role` property (#459) (#642)
 * 3.35 `suppression` object: added `"justificationType"` property (#574) (#672)
 
-* 3.38 `threadflowlocation` object: added new values to `"kinds`" (#530) (#671):
-  * `"expose"`: for exposure of a secret across a trust boundary (e.g. password written to a logfile or an uninitialized stack copied from kernel back to user space)
-  * `"sensitive"`: for a value that is known to be secret e.g. a password or a private key
-  * `"uninitialized"`: for uninitialized memory
+* 3.38 `threadflowlocation` object: added new values to `"kinds`":
+  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"catch"` for catching an exception (#735) (#756)</mark>
+  * `"expose"`: for exposure of a secret across a trust boundary (e.g. password written to a logfile or an uninitialized stack copied from kernel back to user space) (#530) (#671)
+  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"longjmp"` for calls to `longjmp` that rewind the program counter/stack to the location of a previous `setjmp` call (#735) (#756)</mark>
+  * `"sensitive"`: for a value that is known to be secret e.g. a password or a private key (#530) (#671)
+  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"setjmp"` for calls to `setjmp` (#735) (#756)</mark>
+  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"throw"` for throwing an exception (#735) (#756)</mark>
+  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"uninitialized"`: for uninitialized memory (#530) (#671)
+  * `"unwind"` for unwinding stack frame(s) during exception-handling (#735) (#756)
 
 * 3.58 `notification` object: added `"relatedLocations"` property (#491) (#643)
 
