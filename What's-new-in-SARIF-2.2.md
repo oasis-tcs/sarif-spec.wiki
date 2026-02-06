@@ -37,3 +37,4 @@ This is an unofficial list of changes from SARIF 2.1 to 2.2; it covers changes s
 * Fixed the JSON Example for logicalLocation/kind (#670) (#673)
 * Fixed the Comprehensible Example (#719) (#742)
 * Fix typo in XML example of logical locations (#669) (#675)
+* <mark title="Approved addition from 2026-02-05, merge pending ...">Fixed errors in the algorithm for calculating `result.level` (#470) (#758)</mark>
