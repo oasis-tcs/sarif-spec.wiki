@@ -18,8 +18,8 @@ This is an unofficial list of changes from SARIF 2.1 to 2.2; it covers changes s
   * `"sensitive"`: for a value that is known to be secret e.g. a password or a private key (#530) (#671)
   * <mark title="Approved addition from 2026-02-05, merge pending ...">`"setjmp"` for calls to `setjmp` (#735) (#756)</mark>
   * <mark title="Approved addition from 2026-02-05, merge pending ...">`"throw"` for throwing an exception (#735) (#756)</mark>
-  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"uninitialized"`: for uninitialized memory (#530) (#671)
-  * `"unwind"` for unwinding stack frame(s) during exception-handling (#735) (#756)
+  * `"uninitialized"`: for uninitialized memory (#530) (#671)
+  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"unwind"` for unwinding stack frame(s) during exception-handling (#735) (#756)</mark>
 
 * 3.58 `notification` object: added `"relatedLocations"` property (#491) (#643)
 
