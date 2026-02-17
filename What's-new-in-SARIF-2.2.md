@@ -12,19 +12,19 @@ This is an unofficial list of changes from SARIF 2.1 to 2.2; it covers changes s
 * 3.35 `suppression` object: added `"justificationType"` property (#574) (#672)
 
 * 3.38 `threadflowlocation` object: added new values to `"kinds`":
-  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"catch"` for catching an exception (#735) (#756)</mark>
+  * `"catch"` for catching an exception (#735) (#756)
   * `"expose"`: for exposure of a secret across a trust boundary (e.g. password written to a logfile or an uninitialized stack copied from kernel back to user space) (#530) (#671)
-  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"longjmp"` for calls to `longjmp` that rewind the program counter/stack to the location of a previous `setjmp` call (#735) (#756)</mark>
+  * `"longjmp"` for calls to `longjmp` that rewind the program counter/stack to the location of a previous `setjmp` call (#735) (#756)
   * `"sensitive"`: for a value that is known to be secret e.g. a password or a private key (#530) (#671)
-  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"setjmp"` for calls to `setjmp` (#735) (#756)</mark>
-  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"throw"` for throwing an exception (#735) (#756)</mark>
+  * `"setjmp"` for calls to `setjmp` (#735) (#756)
+  * `"throw"` for throwing an exception (#735) (#756)</mark>
   * `"uninitialized"`: for uninitialized memory (#530) (#671)
-  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"unwind"` for unwinding stack frame(s) during exception-handling (#735) (#756)</mark>
+  * `"unwind"` for unwinding stack frame(s) during exception-handling (#735) (#756)
 
 * 3.58 `notification` object: added `"relatedLocations"` property (#491) (#643)
 
 * Appendix J: **Sample `"sourceLanguage"` Values**: new values added for source languages:
-  * <mark title="Approved addition from 2026-02-05, merge pending ...">`"algol68"` (#751) (#754)</mark>
+  * `"algol68"` (#751) (#754)
   * `"assembler"` (#608) (#748)
   * `"sarif"` (#654) (#690)
   * `"systemverilog"` (#687) (#688)
@@ -37,4 +37,4 @@ This is an unofficial list of changes from SARIF 2.1 to 2.2; it covers changes s
 * Fixed the JSON Example for logicalLocation/kind (#670) (#673)
 * Fixed the Comprehensible Example (#719) (#742)
 * Fix typo in XML example of logical locations (#669) (#675)
-* <mark title="Approved addition from 2026-02-05, merge pending ...">Fixed errors in the algorithm for calculating `result.level` (#470) (#758)</mark>
+* Fixed errors in the algorithm for calculating `result.level` (#470) (#758)
