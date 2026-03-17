@@ -49,7 +49,10 @@ This page is not an endorsement of any of the following
 - GCC 15 onwards ships with a utility called [sarif-replay](https://gcc.gnu.org/wiki/libgdiagnostics) which can replay results in .sarif files to stderr as if they were GCC diagnostics
 - [GitHub Advanced Security code scanning](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning)
 - [React component](https://www.sarif.info/#viewersSection)
+- [sfer.nvim](https://github.com/fguisso/sfer.nvim) is a lightweight Neovim plugin designed to visualize SARIF files directly within the editor
 - [Visual Studio extension](https://www.sarif.info/#viewersSection)
 - [VS Code extension](https://www.sarif.info/#viewersSection)
 - [Warnings plugin for Jenkins](https://plugins.jenkins.io/warnings-ng/)
+
+
 
